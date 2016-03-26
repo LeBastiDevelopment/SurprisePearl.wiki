@@ -6,5 +6,5 @@ after that:
 
 - join commands
 
-then you're free. Enjoy :)
+then you're free. Enjoy the plugin :)
 
